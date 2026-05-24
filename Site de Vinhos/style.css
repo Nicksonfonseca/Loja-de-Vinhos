@@ -1,0 +1,177 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    color: rgb(238, 155, 255);
+}
+
+header {
+    padding: 40px;
+    margin: 5px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(158, 68, 180)
+}
+
+nav {
+    margin-top: 10px;
+}
+
+header a {
+    color: rgb(180, 103, 224);
+    text-decoration: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+header a:hover {
+    color: rgb(213, 178, 245);
+}
+
+.subt {
+    color: rgb(211, 117, 240);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 100px;
+    text-align: center;
+}
+
+.subt h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.subt p {
+    font-size: 1.1rem;
+    margin-bottom: 32px;
+}
+
+.btn {
+    background-color: rgb(137, 37, 161);
+    color: black;
+    padding: 12px 32px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    background-color: rgb(192, 97, 216);
+    transition: 0.5s;
+}
+
+.sobre {
+    padding: 60px 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.sobre h2 {
+    margin-bottom: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(158, 68, 180);
+}
+
+.sobre p {
+    margin-bottom: 5px;
+}
+
+.produtos {
+    background-color: rgb(19, 1, 1);
+    padding: 60px;
+}
+
+.produtos h2 {
+    color: rgb(158, 68, 180);
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#produtos-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #711f79;
+    border: 2px solid rgb(238, 54, 255);
+    color: black;
+    width: 180px;
+    padding: 24px 16px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 10px rgb(0, 0, 0);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, o.3);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #f25eff;
+    box-shadow: #eb13ff;
+}
+
+.card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: rgb(223, 135, 245);
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+.preco {
+    color: rgb(229, 108, 240);
+}
+
+.contato {
+    padding: 60px;
+    text-align: center;
+}
+
+.contato h2 {
+    color: rgb(158, 68, 180);
+    margin-bottom: 35px;
+}
+
+.contato p {
+    margin-bottom: 10px;
+}
+
+.contato .rotulo {
+    color: rgb(158, 68, 180);
+    margin-top: 15px;
+}
+
+.contato-card {
+    width: 230px;
+}
+
+#contato-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    color: rgb(158, 68, 180);
+}
